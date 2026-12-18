@@ -1,6 +1,6 @@
 # Algorithmic trading signals and backtester
 
-• Backtest engine: signals are computed on bar t and traded on bar t+1, so there is no look-ahead bias. One-way transaction costs are set in basis points (COST_BPS).
+•Backtest engine: signals are computed on bar t and traded on bar t+1, so there is no look-ahead bias. One-way transaction costs are set in basis points (COST_BPS).
 
 • Metrics: CAGR, volatility, Sharpe, max drawdown, Calmar, hit rate and turnover.
 
